@@ -1,0 +1,25 @@
+=========================================================
+GUIA RÁPIDO: AMBIENTE VIRTUAL (VENV) E DEPENDÊNCIAS
+=========================================================
+
+1. CRIAR O AMBIENTE VIRTUAL (Execute na raiz do projeto):
+   python -m venv .venv
+
+2. ATIVAR O AMBIENTE VIRTUAL:
+   - No Windows (PowerShell):
+     .venv\Scripts\Activate.ps1
+
+   - No Windows (CMD):
+     .venv\Scripts\activate.bat
+
+   - No Linux / WSL / macOS:
+     source .venv/bin/activate
+
+3. INSTALAR AS DEPENDÊNCIAS:
+   pip install -r requirements.txt
+
+4. EXECUTAR O PROJETO:
+   python main.py
+
+5. DESATIVAR O AMBIENTE VIRTUAL (Quando terminar):
+   deactivate

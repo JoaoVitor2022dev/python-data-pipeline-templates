@@ -1,0 +1,6 @@
+polars
+pyarrow
+adbc-driver-postgresql
+sqlalchemy
+psycopg2-binary
+python-dotenv
